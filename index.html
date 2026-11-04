@@ -11,7 +11,7 @@
 <meta name="geo.region" content="FR-75">
 <meta name="geo.placename" content="Paris 16e">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"Arcane Conseil","description":"Cabinet de conseil à Paris 16e : conseil privé en image, parole publique, gestion de crise et stratégie de carrière, et services marketing (création de site web, vidéo motion design, SEO et LLM, audit marketing).","email":"arcaneconseil@gmail.com","telephone":"+33651771858","address":{"@type":"PostalAddress","streetAddress":"Rue du Général Delestraint","postalCode":"75016","addressLocality":"Paris","addressRegion":"Île de France","addressCountry":"FR"},"areaServed":[{"@type":"City","name":"Paris"},{"@type":"AdministrativeArea","name":"Paris 16e arrondissement"}],"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"08:00","closes":"23:30"},"sameAs":["https://www.instagram.com/arcaneconseil/"]}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Arcane Conseil","description":"Cabinet de conseil à Paris 16e : conseil privé en image, parole publique, gestion de crise et stratégie de carrière, et services marketing (création de site web, vidéo motion design, SEO et LLM, audit marketing).","email":"arcaneconseil@gmail.com","telephone":"+33651771858","address":{"@type":"PostalAddress","streetAddress":"6/8 Rue du Général Delestraint","postalCode":"75016","addressLocality":"Paris","addressRegion":"Île de France","addressCountry":"FR"},"areaServed":[{"@type":"City","name":"Paris"},{"@type":"AdministrativeArea","name":"Paris 16e arrondissement"}],"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"08:00","closes":"23:30"},"sameAs":["https://www.instagram.com/arcaneconseil/"]}
 </script>
 <title>Arcane Conseil | Conseil privé et marketing à Paris 16e</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%23FFFFFF%22/%3E%3Cg%20transform%3D%22translate%2811%209%29%20scale%280.42%29%22%3E%3Cpath%20d%3D%22M12%20116%20L50%206%20L88%20116%22%20fill%3D%22none%22%20stroke%3D%22%230B1F4D%22%20stroke-width%3D%2213%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2270%22%20r%3D%229%22%20fill%3D%22%23D7263D%22/%3E%3Cpath%20d%3D%22M45%2074%20L55%2074%20L58.5%2096%20L41.5%2096%20Z%22%20fill%3D%22%23D7263D%22/%3E%3C/g%3E%3C/svg%3E">
@@ -717,7 +717,7 @@ footer{border-top:1px solid var(--trait);padding-block:72px calc(40px + env(safe
     '</div></section>';
     if(s.formules){
       h += '<section class="bloc" style="padding-top:0"><div class="c">' +
-        '<div class="tete"><span class="mono oeil">' + TICK + 'Formules</span><h2>Trois formules, <span class="leger">des prix clairs.</span></h2><p class="note">Tarifs indicatifs hors taxes. Le prix ferme est confirmé après le premier échange.</p></div>' +
+        '<div class="tete"><span class="mono oeil">' + TICK + 'Formules</span><h2>Trois formules, <span class="leger">des prix clairs.</span></h2><p class="note">Tarifs indicatifs, TVA non applicable (article 293 B du CGI). Le prix ferme est confirmé après le premier échange.</p></div>' +
         '<div class="formules">' + s.formules.map(function(f){
           return '<article class="formule' + (f.phare ? ' phare' : '') + '">' + (f.phare ? '<span class="badge">Recommandée</span>' : '') +
             '<h3>' + f.nom + '</h3><div class="prix"><strong>' + f.prix + '</strong><span>' + f.unite + '</span></div>' +
@@ -738,7 +738,7 @@ footer{border-top:1px solid var(--trait);padding-block:72px calc(40px + env(safe
   function A(t){ return '<span class="ac">[' + t + ']</span>'; }
   var LEGAL = {
     'mentions-legales': { titre:'Mentions légales', intro:"Informations relatives à l'éditeur et à l'hébergeur du site, conformément à la loi pour la confiance dans l'économie numérique.", sections:[
-      ['Éditeur du site', '<p><b>Arcane Conseil</b>, Elie Monceau, entrepreneur individuel (EI)</p><ul><li>Adresse : Rue du Général Delestraint, 75016 Paris</li><li>SIRET : ' + A('numéro SIRET') + '</li><li>Email : arcaneconseil@gmail.com</li><li>Téléphone : 06 51 77 18 58</li><li>TVA : ' + A('numéro de TVA intracommunautaire, ou « TVA non applicable, article 293 B du CGI »') + '</li></ul>'],
+      ['Éditeur du site', '<p><b>Arcane Conseil</b>, Elie Monceau, entrepreneur individuel (EI)</p><ul><li>Adresse : 6/8 Rue du Général Delestraint, 75016 Paris</li><li>SIRET : 984 058 362 00042</li><li>Email : arcaneconseil@gmail.com</li><li>Téléphone : 06 51 77 18 58</li><li>TVA non applicable, article 293 B du CGI</li></ul>'],
       ['Directeur de la publication', '<p>Elie Monceau</p>'],
       ['Hébergement', '<ul><li><b>Vercel Inc.</b></li><li>440 N Barranca Ave #4133, Covina, CA 91723, États Unis</li><li>vercel.com</li></ul>'],
       ['Propriété intellectuelle', "<p>L'ensemble des contenus de ce site (textes, logo, éléments graphiques) est la propriété d'Arcane Conseil. Toute reproduction, totale ou partielle, sans autorisation écrite préalable est interdite.</p>"],
@@ -755,18 +755,18 @@ footer{border-top:1px solid var(--trait);padding-block:72px calc(40px + env(safe
     'cookies': { titre:'Politique cookies', intro:"Ce que sont les cookies, ceux que ce site utilise et comment gérer vos choix.", sections:[
       ["Qu'est ce qu'un cookie", "<p>Un cookie est un petit fichier enregistré sur votre appareil lors de la visite d'un site. Il permet notamment de mémoriser vos préférences.</p>"],
       ['Cookies nécessaires', "<p>Ils permettent au site de fonctionner et de mémoriser votre choix concernant les cookies. Ils ne nécessitent pas votre accord.</p>"],
-      ['Autres cookies', "<p>" + A("mesure d'audience ou autres outils, à compléter s'ils sont utilisés") + ". Ils ne sont déposés qu'avec votre accord.</p>"],
+      ['Autres cookies', "<p>Ce site n'utilise aucun outil de mesure d'audience ni aucun cookie publicitaire.</p>"],
       ['Durée de votre choix', "<p>Votre choix est conservé six mois, puis vous est demandé à nouveau.</p>"],
       ['Modifier vos choix', '<p>Vous pouvez changer d\'avis à tout moment.</p><button class="btn vide" type="button" data-gerer-cookies>Gérer les cookies</button>']]},
     'cgv': { titre:'Conditions générales de vente', intro:"Conditions applicables aux prestations de conseil et de marketing proposées par Arcane Conseil.", sections:[
       ['Objet', "<p>Les présentes conditions s'appliquent à toutes les prestations de conseil privé et de marketing réalisées par Arcane Conseil.</p>"],
-      ['Devis et commande', "<p>Chaque prestation fait l'objet d'un devis gratuit, valable " + A('durée de validité') + ". La commande est ferme à la signature du devis.</p>"],
-      ['Tarifs', "<p>Les prix sont exprimés en euros, " + A('HT, ou « TVA non applicable, article 293 B du CGI »') + ". Les tarifs affichés sur le site sont indicatifs. Seul le devis signé fait foi.</p>"],
-      ['Paiement', "<p>" + A("acompte et modalités de paiement") + ". Tout retard de paiement entraîne des pénalités au taux légal en vigueur, et pour les clients professionnels une indemnité forfaitaire de 40 € pour frais de recouvrement.</p>"],
+      ['Devis et commande', "<p>Chaque prestation fait l'objet d'un devis gratuit, valable 30 jours. La commande est ferme à la signature du devis.</p>"],
+      ['Tarifs', "<p>Les prix sont exprimés en euros, TVA non applicable, article 293 B du CGI. Les tarifs affichés sur le site sont indicatifs. Seul le devis signé fait foi.</p>"],
+      ['Paiement', "<p>Un acompte de 50 % est demandé à la signature du devis. Le solde est payable à réception de facture, par virement ou par carte bancaire via un lien de paiement. Tout retard de paiement entraîne des pénalités au taux légal en vigueur, et pour les clients professionnels une indemnité forfaitaire de 40 € pour frais de recouvrement.</p>"],
       ['Exécution', "<p>Arcane Conseil s'engage à mettre en œuvre tous les moyens nécessaires à la bonne réalisation de la prestation.</p>"],
       ['Confidentialité', "<p>Toutes les informations échangées dans le cadre d'une mission restent strictement confidentielles.</p>"],
       ['Droit de rétractation', "<p>Le client consommateur dispose d'un délai de 14 jours à compter de la signature pour se rétracter, sauf si la prestation a commencé à sa demande expresse avant la fin de ce délai.</p>"],
-      ['Litiges', "<p>Les présentes conditions sont soumises au droit français. En cas de litige, une solution amiable sera recherchée en priorité. Médiateur de la consommation : " + A('nom et coordonnées') + '.</p>']]}
+      ['Litiges', "<p>Les présentes conditions sont soumises au droit français. En cas de litige, une solution amiable sera recherchée en priorité. Le client consommateur peut recourir gratuitement à un médiateur de la consommation, conformément aux articles L611-1 et suivants du Code de la consommation.</p>"]]}
   };
   function pageLegale(id){
     var L = LEGAL[id];
