@@ -165,7 +165,7 @@ h2 .leger{color:var(--gris)}
 .carte:hover .lien svg{transform:translateX(4px)}
 .cartes.trois{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media (max-width:900px){.cartes.trois{grid-template-columns:1fr}}
-.faits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0!important;border-top:0!important;margin:8px 0!important}
+.faits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0!important;border-top:0!important;margin:8px 0!important}
 .faits li{display:flex;flex-direction:column;align-items:center;gap:2px;padding:14px 8px}
 .faits li+li{border-left:1px solid var(--trait)}
 .faits b{font-size:1.6rem;font-weight:600;letter-spacing:-.03em}
@@ -233,7 +233,7 @@ h2 .leger{color:var(--gris)}
 .appel h2{max-width:16ch}
 
 /* Contact */
-.points{list-style:none;margin:40px auto 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;max-width:960px}
+.points{list-style:none;margin:40px auto 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:640px}
 .points li{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;font-size:.95rem;padding:24px 20px;border-radius:20px;background:var(--brume)}
 .points li span{font-family:var(--mono);font-size:.72rem;color:var(--bleu)}
 @media (max-width:760px){.points{grid-template-columns:1fr}}
@@ -433,7 +433,7 @@ footer{border-top:1px solid var(--trait);padding-block:72px calc(40px + env(safe
         <span class="mono oeil"><span class="tick"><i></i><i></i><i></i></span>La formation</span>
         <h3>Arcane Builders</h3>
         <p>Apprenez à créer votre app, votre SaaS ou votre agent IA avec l'IA.</p>
-        <ul class="faits"><li><b>30</b><span>chapitres</span></li><li><b>PDF</b><span>et vidéo</span></li><li><b>3</b><span>offres</span></li></ul>
+        <ul class="faits"><li><b>30</b><span>chapitres</span></li><li><b>PDF</b><span>et vidéo</span></li></ul>
         <a class="btn" href="#arcane-builders">Découvrir la formation <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
       </div>
     </div>
@@ -555,7 +555,6 @@ footer{border-top:1px solid var(--trait);padding-block:72px calc(40px + env(safe
       <ul class="points" style="margin-top:0">
         <li><span>30</span>chapitres</li>
         <li><span>PDF et vidéo</span>chaque chapitre dans les deux formats</li>
-        <li><span>3 offres</span>avec des accès différents</li>
       </ul>
     </div>
   </section>
@@ -865,7 +864,7 @@ footer{border-top:1px solid var(--trait);padding-block:72px calc(40px + env(safe
     accueil: ["Conseil en IA à Paris | Arcane Conseil", "Elie vous conseille en stratégie IA, agents IA et SaaS à Paris. Formation IA et Arcane Builders. Premier échange offert."],
     qui: ["Qui sommes nous | Arcane Conseil", "Arcane Conseil, c'est Elie, à Paris. Il conseille directement ses clients sur l'IA, les agents IA et les SaaS. Il conseille, il ne fabrique pas."],
     conseil: ["Services de conseil en IA | Arcane Conseil", "Stratégie IA, conseil agents IA, conseil SaaS et formation IA : les services d'Arcane Conseil à Paris, sur devis."],
-    builders: ["Arcane Builders, formation IA | Arcane Conseil", "Arcane Builders, la formation pour créer votre app, votre SaaS ou votre agent IA avec l'IA : 30 chapitres en PDF et vidéo, 3 offres."],
+    builders: ["Arcane Builders, formation IA | Arcane Conseil", "Arcane Builders, la formation pour créer votre app, votre SaaS ou votre agent IA avec l'IA : 30 chapitres en PDF et vidéo."],
     contact: ["Contact et rendez vous | Arcane Conseil", "Contactez Elie ou prenez rendez vous en visio. Premier échange d'une heure offert, en visio ou à Paris. Réponse sous 48 h."]
   };
   function majMeta(cle, sv, h){
